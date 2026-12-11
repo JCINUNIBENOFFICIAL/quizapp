@@ -276,3 +276,4 @@ footer {
         font-size: 25px;
     }
 }
+.filters-grid{display:grid;grid-template-columns:minmax(180px,1fr) minmax(180px,1fr) minmax(220px,1.4fr);gap:14px;margin-bottom:18px;align-items:end}.filters-grid label{display:block;margin:0 0 8px}.filters-grid select,.filters-grid input{width:100%;padding:12px;border:1px solid #dce1e8;border-radius:7px;background:white;color:#202938;font-size:14px}.custom-date-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.custom-date-fields label{margin:0 0 8px}.reset-btn{padding:8px 10px;border:1px solid #f2c5c5;border-radius:6px;color:#b42318;background:#fff7f6;font-size:12px;white-space:nowrap}.reset-btn:hover{background:#feeceb}@media(max-width:760px){.filters-grid{grid-template-columns:1fr}.custom-date-fields{grid-template-columns:1fr 1fr}}
